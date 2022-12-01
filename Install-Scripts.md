@@ -24,14 +24,14 @@ else
     echo "\nInstallation exited with error code (205) that means the user did not accept the lisence"
 fi
 ```
-## Lets start from line 1 to 6
+## Lines 1 to 6
 1.    Firstly we choose to use the bash to execute our code
 2.    Then we clone the repository
 3.    We go to the directory of the repository
 4.    We display the license
 5.    Then we print if you want to accept it
 6.    And we take the input
-## Lets Discuss The if statement into 2 Parts:
+## The If statement into 2 Parts:
    ### Part 1
            1.We Check the condition
            2.We display if they want to update the system
