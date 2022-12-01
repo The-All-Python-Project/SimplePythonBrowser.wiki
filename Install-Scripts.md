@@ -25,28 +25,28 @@ else
 fi
 ```
 ## Lines 1 to 6
-1.    Firstly we choose to use the bash to execute our code
-2.    Then we clone the repository
-3.    We go to the directory of the repository
-4.    We display the license
-5.    Then we print if you want to accept it
-6.    And we take the input
+1.Firstly we choose to use the bash to execute our code\
+2.Then we clone the repository\
+3.We go to the directory of the repository\
+4.We display the license\
+5.Then we print if you want to accept it\
+6.And we take the input
 ## The If statement into 2 Parts
    ### Part 1
-           1.We Check the condition
-           2.We display if they want to update the system
-           3.We take the input
-           4.Check the condition
-            4.1 If choose to upgrade
-                 Update using apt
-            4.2 If choose to not upgrade
-                 Display Not going to upgrade
-           5.Installing using apt python, python3 , python-pip(aka: pip), python3-pip
-           6.Using pip to install needed libraries
-           7.Display that we are done
+   1.We Check the condition\
+   2.We display if they want to update the system\
+   3.We take the input\
+   4.Check the condition\
+   4.1 If choose to upgrade\
+   Update using apt\
+   4.2 If choose to not upgrade\
+   Display Not going to upgrade\
+   5.Installing using apt python, python3 , python-pip(aka: pip), python3-pip\
+   6.Using pip to install needed libraries\
+   7.Display that we are done
    ### Part 2
-            1. Display that the user didn't agree so the install was aborted
-            2. Close the if statement
+   1. Display that the user didn't agree so the install was aborted\
+   2. Close the if statement
 # Red Hat (RPM) Install Script
 ```
 #!/bin/bash
@@ -65,21 +65,21 @@ else
 fi
 ```
 ## Lines 1 to 6
-1.    Firstly we choose to use the bash to execute our code
-2.    Then we clone the repository
-3.    We go to the directory of the repository
-4.    We display the license
-5.    Then we print if you want to accept it
-6.    And we take the input
+1.Firstly we choose to use the bash to execute our code\
+2.Then we clone the repository\
+3.We go to the directory of the repository\
+4.We display the license\
+5.Then we print if you want to accept it\
+6.And we take the input
 ## The If statement into 2 Parts
    ### Part 1
-           1.We Check the condition
-           5.Installing using dnf python, python3 , python-pip(aka: pip), python3-pip
-           6.Using pip to install needed libraries
-           7.Display that we are done
+   1.We Check the condition\
+   2.Installing using dnf python, python3 , python-pip(aka: pip), python3-pip\
+   3.Using pip to install needed libraries\
+   4.Display that we are done
    ### Part 2
-            1. Display that the user didn't agree so the install was aborted
-            2. Close the if statement
+   1. Display that the user didn't agree so the install was aborted\
+   2. Close the if statement
 # Arch Install Script
 ```
 #!/bin/bash
@@ -107,28 +107,28 @@ else
 fi
 ```
 ## Lines 1 to 6
-1.    Firstly we choose to use the bash to execute our code
-2.    Then we clone the repository
-3.    We go to the directory of the repository
-4.    We display the license
-5.    Then we print if you want to accept it
-6.    And we take the input
+1.Firstly we choose to use the bash to execute our code\
+2.Then we clone the repository\
+3.We go to the directory of the repository\
+4.We display the license\
+5.Then we print if you want to accept it\
+6.And we take the input
 ## The If statement into 2 Parts
    ### Part 1
-           1.We Check the condition
-           2.We display if they want to update the system
-           3.We take the input
-           4.Check the condition
-            4.1 If choose to upgrade
-                 Update using pacman
-            4.2 If choose to not upgrade
-                 Display Not going to upgrade
-           5.Installing using pacman python, python3 , python-pip(aka: pip), python3-pip
-           6.Using pip to install needed libraries
-           7.Display that we are done
+   1.We Check the condition\
+   2.We display if they want to update the system\
+   3.We take the input\
+   4.Check the condition\
+   4.1 If choose to upgrade\
+   Update using pacman\
+   4.2 If choose to not upgrade\
+   Display Not going to upgrade\
+   5.Installing using pacman python, python3 , python-pip(aka: pip), python3-pip\
+   6.Using pip to install needed libraries\
+   7.Display that we are done
    ### Part 2
-            1. Display that the user didn't agree so the install was aborted
-            2. Close the if statement
+   1. Display that the user didn't agree so the install was aborted\
+   2. Close the if statement
 # Auto Run Script
 ```
 #!/bin/bash
@@ -136,8 +136,8 @@ fi
 # cd YOURFILEPATHTOTHEDIRECTORIYOUINSTALLED
 python3 Simple_browser.py
 ```
-1. Using bash
-2. Uncomment 3rd line for the bash to change the directory to where you installed it
-3. Just runing file using python
+1.Using bash\
+2.Uncomment 3rd line for the bash to change the directory to where you installed it\
+3.Just runing file using python
     
 
