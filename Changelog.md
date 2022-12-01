@@ -1,6 +1,6 @@
 Here is the changelog
 # V.1.0
-Initial release\  
+Initial release  
 No icons whatsoever\
 Only text basic functions
 # V.1.1
