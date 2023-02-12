@@ -23,8 +23,8 @@ Faster download speed sites and availability v1.4 Was the most availiable versio
 Has Good windows back compatability Including windows vista and later support\
 Finally changed to inno setup with no upload problems to github\
 New browser icon\
-Improved the updater\ 
-Red-Hat based support\ 
+Improved the updater\
+Red-Hat based support\
 Bug fixes\
 v1.5 The most feature and fixes update ever seen by the browser
 # V.1.6 (Newest Release)
